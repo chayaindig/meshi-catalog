@@ -1,0 +1,29 @@
+.tilted-tiles {
+  position: relative;
+  overflow: hidden;
+}
+
+.tilted-tiles-plane {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: grid;
+}
+
+.tilted-tiles-strip {
+  overflow: hidden;
+}
+
+.tilted-tiles-track {
+  display: flex;
+  flex-direction: column;
+}
+
+.tilted-tiles-tile {
+  width: 100%;
+  flex-shrink: 0;
+  background-color: #e5e5e5;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}

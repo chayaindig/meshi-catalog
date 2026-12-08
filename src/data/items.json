@@ -1,0 +1,1786 @@
+{
+  "items": [
+    {
+      "code": "M-001",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 12 | קוטר 6.5"
+        }
+      ],
+      "images": [
+        "products/M-001.webp"
+      ],
+      "needsCompletion": true,
+      "source": "12:6.5.jpeg",
+      "hashes": [
+        "2c9f5161e0dff7ef55f8eece71594428aaa0c162"
+      ]
+    },
+    {
+      "code": "M-002",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 13 | קוטר 14"
+        }
+      ],
+      "images": [
+        "products/M-002.webp"
+      ],
+      "needsCompletion": true,
+      "source": "13:14.jpeg",
+      "hashes": [
+        "a95bc73ad1043a85d10c35f578b1e13c4f35377c"
+      ]
+    },
+    {
+      "code": "M-003",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 18 | קוטר 12"
+        }
+      ],
+      "images": [
+        "products/M-003.webp"
+      ],
+      "needsCompletion": true,
+      "source": "18:12.jpeg",
+      "hashes": [
+        "bf590b73d0e3a20d75df078720559c7fa2d95630"
+      ]
+    },
+    {
+      "code": "M-004",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 20 | קוטר 13"
+        }
+      ],
+      "images": [
+        "products/M-004.webp"
+      ],
+      "needsCompletion": true,
+      "source": "20:13.jpeg",
+      "hashes": [
+        "53c092e7b09ecae6fdaa0f5ec2f9e9c8b640e800"
+      ]
+    },
+    {
+      "code": "M-005",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "קטן",
+          "dims": "גובה 21"
+        },
+        {
+          "label": "בינוני",
+          "dims": "גובה 26"
+        },
+        {
+          "label": "גדול",
+          "dims": "גובה 30"
+        }
+      ],
+      "images": [
+        "products/M-005.webp"
+      ],
+      "needsCompletion": true,
+      "source": "21-קטן 26-בינוני 30-גדול.jpeg",
+      "hashes": [
+        "672a78beed76e8539e46f846bf84891c6d942748"
+      ]
+    },
+    {
+      "code": "M-006",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 22"
+        }
+      ],
+      "images": [
+        "products/M-006.webp"
+      ],
+      "needsCompletion": true,
+      "source": "22.jpeg",
+      "hashes": [
+        "5eb327ce5ce822eda6215c2fd3b764c64b27a3a4"
+      ]
+    },
+    {
+      "code": "M-007",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 24 | קוטר 15"
+        }
+      ],
+      "images": [
+        "products/M-007.webp"
+      ],
+      "needsCompletion": true,
+      "source": "24:15.jpeg",
+      "hashes": [
+        "fbf32ae61dab93ca20257a0794a18b1a8f1e13b9"
+      ]
+    },
+    {
+      "code": "M-008",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 25 | קוטר 12"
+        }
+      ],
+      "images": [
+        "products/M-008.webp"
+      ],
+      "needsCompletion": true,
+      "source": "25:12.jpeg",
+      "hashes": [
+        "81ab04d8fe5b1a71b80038c34e0d8144a899ea4b"
+      ]
+    },
+    {
+      "code": "M-009",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 25 | קוטר 12"
+        }
+      ],
+      "images": [
+        "products/M-009.webp"
+      ],
+      "needsCompletion": true,
+      "source": "25:12f.jpeg",
+      "hashes": [
+        "7f2ed6e7f7d58a011cc898dba9ba81429b04bb20"
+      ]
+    },
+    {
+      "code": "M-010",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 26 | קוטר 10"
+        }
+      ],
+      "images": [
+        "products/M-010.webp"
+      ],
+      "needsCompletion": true,
+      "source": "26:10.jpeg",
+      "hashes": [
+        "ae2460d55e5ee704a27301067cb90179a4100b49"
+      ]
+    },
+    {
+      "code": "M-011",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 34 | קוטר 16"
+        }
+      ],
+      "images": [
+        "products/M-011.webp"
+      ],
+      "needsCompletion": true,
+      "source": "34:16.jpeg",
+      "hashes": [
+        "70bdf698f4b163b0c9720adf2b768d4b5f88aa6e"
+      ]
+    },
+    {
+      "code": "M-012",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 35 | קוטר 25"
+        }
+      ],
+      "images": [
+        "products/M-012.webp"
+      ],
+      "needsCompletion": true,
+      "source": "35:25.jpeg",
+      "hashes": [
+        "ae662d6ecfe99d755a5243d13430e3966f8ad2f2"
+      ]
+    },
+    {
+      "code": "M-013",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 35"
+        }
+      ],
+      "images": [
+        "products/M-013.webp"
+      ],
+      "needsCompletion": true,
+      "source": "35.jpeg",
+      "hashes": [
+        "425e01732d7102543b8ac2f27fdc6a4fd004415a"
+      ]
+    },
+    {
+      "code": "M-014",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 50 | קוטר 6.5"
+        }
+      ],
+      "images": [
+        "products/M-014.webp"
+      ],
+      "needsCompletion": true,
+      "source": "50:6.5.jpeg",
+      "hashes": [
+        "3337dc0bdd667c2769ef113ec577de77ad6f6ee4"
+      ]
+    },
+    {
+      "code": "M-015",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 50 | קוטר 8"
+        }
+      ],
+      "images": [
+        "products/M-015.webp"
+      ],
+      "needsCompletion": true,
+      "source": "50:8.jpeg",
+      "hashes": [
+        "75f8a160937f89d60cf5e940ce236c8b42fea41c"
+      ]
+    },
+    {
+      "code": "M-016",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 60 | קוטר 45"
+        }
+      ],
+      "images": [
+        "products/M-016.webp"
+      ],
+      "needsCompletion": true,
+      "source": "60:45.jpeg",
+      "hashes": [
+        "359b5fd8f5e66c268c55869a39bc697cce242949"
+      ]
+    },
+    {
+      "code": "M-017",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 65 | קוטר 50"
+        }
+      ],
+      "images": [
+        "products/M-017.webp"
+      ],
+      "needsCompletion": true,
+      "source": "65:50.jpeg",
+      "hashes": [
+        "0747f264ccc16d9a2d7bce80bf81ced06cd348ca"
+      ]
+    },
+    {
+      "code": "M-018",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 9 | קוטר 16"
+        }
+      ],
+      "images": [
+        "products/M-018.webp"
+      ],
+      "needsCompletion": true,
+      "source": "9:16.jpeg",
+      "hashes": [
+        "642942ab7b2eb21f760da4100e1cdc21554557fb"
+      ]
+    },
+    {
+      "code": "M-019",
+      "name": "אהיל",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-019.webp"
+      ],
+      "needsCompletion": true,
+      "source": "אהיל .jpeg",
+      "hashes": [
+        "bdfcbedf689a146e9d6636ae78bf68d832f416ba"
+      ]
+    },
+    {
+      "code": "M-020",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "בינוני",
+          "dims": "גובה 80"
+        }
+      ],
+      "images": [
+        "products/M-020.webp"
+      ],
+      "needsCompletion": true,
+      "source": "בינוני-80.jpeg",
+      "hashes": [
+        "e9a3a0c40464bc8c5772a0d366936234a140c473"
+      ]
+    },
+    {
+      "code": "M-021",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "גדול",
+          "dims": "גובה 30"
+        },
+        {
+          "label": "קטן",
+          "dims": "גובה 20"
+        }
+      ],
+      "images": [
+        "products/M-021.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גדול -30 קטן-20.jpeg",
+      "hashes": [
+        "54d0b26de26b00a7fc3a47bfec5cabebb804c22d"
+      ]
+    },
+    {
+      "code": "M-022",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "גדול",
+          "dims": "גובה 30 | פתח 8"
+        },
+        {
+          "label": "קטן",
+          "dims": "גובה 26 | פתח 8"
+        }
+      ],
+      "images": [
+        "products/M-022.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גדול 30  פתח 8 קטן 26 פתח 8.jpeg",
+      "hashes": [
+        "e21130bc18e828a29be0e00221f85dd51fc040d4"
+      ]
+    },
+    {
+      "code": "M-023",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "גדול",
+          "dims": "גובה 18 | פתח 30"
+        }
+      ],
+      "images": [
+        "products/M-023.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גדול גובה-18 פתח 30.jpeg",
+      "hashes": [
+        "041bf88bb1645f92a1a0ed903b34e10a50830ef9"
+      ]
+    },
+    {
+      "code": "M-024",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "גדול",
+          "dims": "גובה 60"
+        },
+        {
+          "label": "בינוני",
+          "dims": "גובה 45"
+        },
+        {
+          "label": "קטן",
+          "dims": "גובה 30"
+        }
+      ],
+      "images": [
+        "products/M-024.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גדול- גובה-60 בינוני-גובה-45 קטן-גובה-30.jpeg",
+      "hashes": [
+        "f44fac2d18981fa09c8dccd43e7e9fc6abf278cc"
+      ]
+    },
+    {
+      "code": "M-025",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "גדול",
+          "dims": "גובה 1 מטר"
+        },
+        {
+          "label": "בינוני",
+          "dims": "גובה 80"
+        },
+        {
+          "label": "קטן",
+          "dims": "גובה 55"
+        }
+      ],
+      "images": [
+        "products/M-025.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גדול-1 מטר בינוני-80  קטן-55.jpeg",
+      "hashes": [
+        "e96275cf485e1b22eb82acd383d6a4afd3fe540f"
+      ]
+    },
+    {
+      "code": "M-026",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "גדול",
+          "dims": "גובה 14"
+        },
+        {
+          "label": "קטן",
+          "dims": "גובה 10"
+        }
+      ],
+      "images": [
+        "products/M-026.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גדול-14 קטן-10.jpeg",
+      "hashes": [
+        "38918372c99772ee6612c1c67b7d21bf420f9d0f"
+      ]
+    },
+    {
+      "code": "M-027",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "גדול",
+          "dims": "גובה 19"
+        },
+        {
+          "label": "בינוני",
+          "dims": "גובה 17"
+        },
+        {
+          "label": "קטן",
+          "dims": "גובה 14"
+        }
+      ],
+      "images": [
+        "products/M-027.webp",
+        "products/M-027-1.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גדול-19 בינוני-17 קטן-14.zip",
+      "hashes": [
+        "1894310d498e6f4030fb7a02bcca2f71076ab88b",
+        "4bff9f446573dae965b6b71bb5098efbed2ae31a"
+      ]
+    },
+    {
+      "code": "M-028",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "גדול",
+          "dims": "גובה 20"
+        },
+        {
+          "label": "קטן",
+          "dims": "גובה 14"
+        }
+      ],
+      "images": [
+        "products/M-028.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גדול-20 קטן-14.jpeg",
+      "hashes": [
+        "dfd3c4853352139af3ff9e2c6b698a8b779e7122"
+      ]
+    },
+    {
+      "code": "M-029",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "גדול",
+          "dims": "גובה 25"
+        },
+        {
+          "label": "בינוני",
+          "dims": "גובה 20"
+        },
+        {
+          "label": "קטן",
+          "dims": "גובה 14"
+        }
+      ],
+      "images": [
+        "products/M-029.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גדול-25 בינוני-20 קטן-14.jpeg",
+      "hashes": [
+        "d7ff5745ffb352fe98a2708d69424aa0f7f4a01f"
+      ]
+    },
+    {
+      "code": "M-030",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "גדול",
+          "dims": "גובה 26"
+        },
+        {
+          "label": "בינוני",
+          "dims": "גובה 23"
+        },
+        {
+          "label": "קטן",
+          "dims": "גובה 20"
+        }
+      ],
+      "images": [
+        "products/M-030.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גדול-26 בינוני-23 קטן-20.jpeg",
+      "hashes": [
+        "8e01815ebd905ac9aa50fa06b2243fa5a1cf88c3"
+      ]
+    },
+    {
+      "code": "M-031",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "גדול",
+          "dims": "גובה 38"
+        },
+        {
+          "label": "בינוני",
+          "dims": "גובה 22"
+        },
+        {
+          "label": "קטן",
+          "dims": "גובה 17"
+        }
+      ],
+      "images": [
+        "products/M-031.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גדול-38 בינוני-22 קטן-17.jpeg",
+      "hashes": [
+        "b52e8f1f23969fb15f128df171444bb48d7bab90"
+      ]
+    },
+    {
+      "code": "M-032",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "גדול",
+          "dims": "גובה 50"
+        },
+        {
+          "label": "קטן",
+          "dims": "גובה 38"
+        }
+      ],
+      "images": [
+        "products/M-032.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גדול-50 קטן-38.jpeg",
+      "hashes": [
+        "c7bbfc0e337f7b26e42d7d280b84730a96b893cb"
+      ]
+    },
+    {
+      "code": "M-033",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "גדול",
+          "dims": "גובה 23"
+        },
+        {
+          "label": "בינוני",
+          "dims": "גובה 20"
+        },
+        {
+          "label": "קטן",
+          "dims": "גובה 18"
+        }
+      ],
+      "images": [
+        "products/M-033.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גדול-גובה-23 בינוני-גובה-20 קטן-גובה-18.jpeg",
+      "hashes": [
+        "870a4dc175e932393f0f200790068ba5573da220"
+      ]
+    },
+    {
+      "code": "M-034",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "גדול",
+          "dims": "גובה 30 | פתח 9"
+        },
+        {
+          "label": "קטן",
+          "dims": "גובה 25 | פתח 9"
+        }
+      ],
+      "images": [
+        "products/M-034.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גדול-גובה-30 פתח-9 קטן-גובה-25 פתח-9.jpeg",
+      "hashes": [
+        "9d6457a4731f77a9fba7182ae530cb0e1039858f"
+      ]
+    },
+    {
+      "code": "M-035",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 27 | פתח 5"
+        }
+      ],
+      "images": [
+        "products/M-035.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה -27 ״ פתח 5״.jpeg",
+      "hashes": [
+        "6f1500c879616b5e4320dbcb7262905c685e94cd"
+      ]
+    },
+    {
+      "code": "M-036",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 80"
+        }
+      ],
+      "images": [
+        "products/M-036.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה -80.jpeg",
+      "hashes": [
+        "9ab78f66fd5b158b45b1227d745961615f23ccf3"
+      ]
+    },
+    {
+      "code": "M-037",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 28 | פתח 8"
+        }
+      ],
+      "images": [
+        "products/M-037.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה 28 פתח 8.jpeg",
+      "hashes": [
+        "9d8cc1627350aacd6c6e679e3692573ae25d1612"
+      ]
+    },
+    {
+      "code": "M-038",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 30 | פתח 13"
+        }
+      ],
+      "images": [
+        "products/M-038.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה 30 פתח 13.jpeg",
+      "hashes": [
+        "b846cb9a84dfa8ec4f4f55718921bdee49bd9983"
+      ]
+    },
+    {
+      "code": "M-039",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 30 | פתח 22:10"
+        }
+      ],
+      "images": [
+        "products/M-039.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה 30 פתח 22:10.jpeg",
+      "hashes": [
+        "31fec15f046b4436ffcad4157c39a0915b0c073b"
+      ]
+    },
+    {
+      "code": "M-040",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 30 | פתח 8"
+        }
+      ],
+      "images": [
+        "products/M-040.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה 30 פתח 8.jpeg",
+      "hashes": [
+        "ca477673059f108d75a1d5d8834efac12e008214"
+      ]
+    },
+    {
+      "code": "M-041",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 6"
+        }
+      ],
+      "images": [
+        "products/M-041.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה 6.jpeg",
+      "hashes": [
+        "fd48b762cc00212d9a4b12f720cf20c4cb8209aa"
+      ]
+    },
+    {
+      "code": "M-042",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 80"
+        }
+      ],
+      "images": [
+        "products/M-042.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה 80.jpeg",
+      "hashes": [
+        "b6359ffcb940d4530a6b9d11c028bf1b21f7f84f"
+      ]
+    },
+    {
+      "code": "M-043",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 9"
+        }
+      ],
+      "images": [
+        "products/M-043.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה 9.jpeg",
+      "hashes": [
+        "354ede8f9a63f8fb92387293dcc8c1c8406b88c2"
+      ]
+    },
+    {
+      "code": "M-044",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 10"
+        }
+      ],
+      "images": [
+        "products/M-044.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה-10.jpeg",
+      "hashes": [
+        "c74e07f179a702831f0509fe344f6721b1df1292"
+      ]
+    },
+    {
+      "code": "M-045",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 16"
+        }
+      ],
+      "images": [
+        "products/M-045.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה-16.jpeg",
+      "hashes": [
+        "e488d16d369e278e185e397327b1c2911468d913"
+      ]
+    },
+    {
+      "code": "M-046",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 18"
+        }
+      ],
+      "images": [
+        "products/M-046.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה-18.jpeg",
+      "hashes": [
+        "9c1c267cbd937ec16706db5a8554271dfa20343f"
+      ]
+    },
+    {
+      "code": "M-047",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 24 | פתח 10"
+        }
+      ],
+      "images": [
+        "products/M-047.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה-24״ פתח 10״.jpeg",
+      "hashes": [
+        "c84bd15bdabddc2d483265835263959e51315c37"
+      ]
+    },
+    {
+      "code": "M-048",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 36"
+        }
+      ],
+      "images": [
+        "products/M-048.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה-36.jpeg",
+      "hashes": [
+        "fe53e4d94394f22a1af8202350f1fe5a46f4e41c"
+      ]
+    },
+    {
+      "code": "M-049",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 37"
+        }
+      ],
+      "images": [
+        "products/M-049.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה-37.jpeg",
+      "hashes": [
+        "45b0e5e181516fd66c28da4f444d8dec5a49d136"
+      ]
+    },
+    {
+      "code": "M-050",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 38"
+        }
+      ],
+      "images": [
+        "products/M-050.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה-38.jpeg",
+      "hashes": [
+        "143acb3b3fdb1086c4f2cb5308d098c1cbd31095"
+      ]
+    },
+    {
+      "code": "M-051",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 56"
+        }
+      ],
+      "images": [
+        "products/M-051.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה-56.jpeg",
+      "hashes": [
+        "8af672c869d959948d5dfc8c750159634e0f3d83"
+      ]
+    },
+    {
+      "code": "M-052",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 6"
+        }
+      ],
+      "images": [
+        "products/M-052.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה-6.jpeg",
+      "hashes": [
+        "aa5b90b9182ed4964471945cf3cc0f4a85e8d853"
+      ]
+    },
+    {
+      "code": "M-053",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 6"
+        }
+      ],
+      "images": [
+        "products/M-053.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה-6r.jpeg",
+      "hashes": [
+        "af923b0231746083c2ab74ce4b18ea79264af809"
+      ]
+    },
+    {
+      "code": "M-054",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 7"
+        }
+      ],
+      "images": [
+        "products/M-054.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה-7.jpeg",
+      "hashes": [
+        "8421783e1805adb0cde7356cdb6c7053769ce943"
+      ]
+    },
+    {
+      "code": "M-055",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 8"
+        }
+      ],
+      "images": [
+        "products/M-055.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה-8.jpeg",
+      "hashes": [
+        "07934b633d4da56410e6ec16d88f53ab9339f8a7"
+      ]
+    },
+    {
+      "code": "M-056",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 80"
+        }
+      ],
+      "images": [
+        "products/M-056.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה-80.jpeg",
+      "hashes": [
+        "c5b8d48e72286df6b6689cab0d239f8c2c665f5e"
+      ]
+    },
+    {
+      "code": "M-057",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 80"
+        }
+      ],
+      "images": [
+        "products/M-057.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה-80f.jpeg",
+      "hashes": [
+        "a2ffa3e1752a5d7b2c44d58382c6e2252b623f2d"
+      ]
+    },
+    {
+      "code": "M-058",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": "גובה 84"
+        }
+      ],
+      "images": [
+        "products/M-058.webp"
+      ],
+      "needsCompletion": true,
+      "source": "גובה-84.jpeg",
+      "hashes": [
+        "63913c292194c3913ec76e5f6982de7605dca50b"
+      ]
+    },
+    {
+      "code": "M-059",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "קטן",
+          "dims": "גובה 28"
+        },
+        {
+          "label": "בינוני",
+          "dims": "גובה 34"
+        },
+        {
+          "label": "גדול",
+          "dims": "גובה 65"
+        }
+      ],
+      "images": [
+        "products/M-059.webp"
+      ],
+      "needsCompletion": true,
+      "source": "קטן-28 בינוני-34 גדול -65.jpeg",
+      "hashes": [
+        "6fefc2fb27a017cc0c56583d16d3d083a712e26b"
+      ]
+    },
+    {
+      "code": "M-060",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "קטן",
+          "dims": "גובה 30"
+        },
+        {
+          "label": "גדול",
+          "dims": "גובה 37"
+        }
+      ],
+      "images": [
+        "products/M-060.webp"
+      ],
+      "needsCompletion": true,
+      "source": "קטן-30 גדול 37.jpeg",
+      "hashes": [
+        "46088d6aa8ee5f0c8ed858122b0f429fa870f301"
+      ]
+    },
+    {
+      "code": "M-061",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "קטן",
+          "dims": "גובה 55"
+        }
+      ],
+      "images": [
+        "products/M-061.webp"
+      ],
+      "needsCompletion": true,
+      "source": "קטן-55.jpeg",
+      "hashes": [
+        "dba3ceeb440b8ecac34829508b86c2fb43a08171"
+      ]
+    },
+    {
+      "code": "M-062",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "קטן",
+          "dims": "גובה 15 | פתח 25"
+        }
+      ],
+      "images": [
+        "products/M-062.webp"
+      ],
+      "needsCompletion": true,
+      "source": "קטן-גובה15 פתח-25.jpeg",
+      "hashes": [
+        "2b2049bf67654e6998b44167b5d05a83f9b20de1"
+      ]
+    },
+    {
+      "code": "M-063",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-063.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Image 2026-12-07 at 11.35.20.jpeg",
+      "hashes": [
+        "0b86a257176e518fd66b8aabb06d9d025209a7ff"
+      ]
+    },
+    {
+      "code": "M-064",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-064.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Image 2026-12-07 at 11.38.35 (1).jpeg",
+      "hashes": [
+        "b4df1bec15cfb55ac8d4b1cb3475ad16aafb65be"
+      ]
+    },
+    {
+      "code": "M-065",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-065.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Image 2026-12-07 at 11.38.35.jpeg",
+      "hashes": [
+        "0d482e29e993041b08648d6294f89f8491b8e8ab"
+      ]
+    },
+    {
+      "code": "M-066",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-066.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Image 2026-12-07 at 11.38.37.jpeg",
+      "hashes": [
+        "46b7ea69314ac9e696137c682fb6fd10fa65b200"
+      ]
+    },
+    {
+      "code": "M-067",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-067.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Unknown 2026-12-07 at 18.44.50.zip/WhatsApp Image 2026-12-07 at 11.39.35 (1).jpeg",
+      "hashes": [
+        "68b4e9711dc4e9c39fd537ae400db79d410dd0ba"
+      ]
+    },
+    {
+      "code": "M-068",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-068.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Unknown 2026-12-07 at 18.44.50.zip/WhatsApp Image 2026-12-07 at 11.39.35.jpeg",
+      "hashes": [
+        "3fefdb3480402713ec0a408253143b3e2893ecdf"
+      ]
+    },
+    {
+      "code": "M-069",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-069.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Unknown 2026-12-07 at 18.47.00.zip/WhatsApp Image 2026-12-07 at 11.39.34 (1).jpeg",
+      "hashes": [
+        "74e8fec58ee9656e311896ebb13237966514f9d0"
+      ]
+    },
+    {
+      "code": "M-070",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-070.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Unknown 2026-12-07 at 18.47.00.zip/WhatsApp Image 2026-12-07 at 11.39.34 (2).jpeg",
+      "hashes": [
+        "6c6970b3206a8927fdb1ee87c3efc15ef85fc6c0"
+      ]
+    },
+    {
+      "code": "M-071",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-071.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Unknown 2026-12-07 at 18.47.00.zip/WhatsApp Image 2026-12-07 at 11.39.34 (3).jpeg",
+      "hashes": [
+        "7f9b17762f90be861c0788dfe180547dc6da72f0"
+      ]
+    },
+    {
+      "code": "M-072",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-072.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Unknown 2026-12-07 at 18.47.00.zip/WhatsApp Image 2026-12-07 at 11.39.34 (4).jpeg",
+      "hashes": [
+        "92bd64ac62a82fa1d944bd919e65800312ccee6b"
+      ]
+    },
+    {
+      "code": "M-073",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-073.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Unknown 2026-12-07 at 18.47.00.zip/WhatsApp Image 2026-12-07 at 11.39.34 (5).jpeg",
+      "hashes": [
+        "49fd8593fd8097dcfb622235310069919d2a3620"
+      ]
+    },
+    {
+      "code": "M-074",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-074.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Unknown 2026-12-07 at 18.47.00.zip/WhatsApp Image 2026-12-07 at 11.39.34.jpeg",
+      "hashes": [
+        "abfb7353fcf6b0e3fdc8dec6450a385b0179b487"
+      ]
+    },
+    {
+      "code": "M-075",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-075.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Unknown 2026-12-07 at 18.47.00.zip/WhatsApp Image 2026-12-07 at 11.39.35 (1).jpeg",
+      "hashes": [
+        "76b0c80dfc07fe4ab14ee563239592bba68f8478"
+      ]
+    },
+    {
+      "code": "M-076",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-076.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Unknown 2026-12-07 at 18.47.00.zip/WhatsApp Image 2026-12-07 at 11.39.35 (2).jpeg",
+      "hashes": [
+        "e1daa39f815854ff116832e2a22bad709c2251a5"
+      ]
+    },
+    {
+      "code": "M-077",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-077.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Unknown 2026-12-07 at 18.47.00.zip/WhatsApp Image 2026-12-07 at 11.39.35 (3).jpeg",
+      "hashes": [
+        "6ad618ec0f6d6416911319f0e669aa0c6e4d70c9"
+      ]
+    },
+    {
+      "code": "M-078",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-078.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Unknown 2026-12-07 at 18.47.00.zip/WhatsApp Image 2026-12-07 at 11.39.35 (4).jpeg",
+      "hashes": [
+        "eafbaae4c5f39b29d79e2b4f202701f821237a78"
+      ]
+    },
+    {
+      "code": "M-079",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-079.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Unknown 2026-12-07 at 18.47.00.zip/WhatsApp Image 2026-12-07 at 11.39.35.jpeg",
+      "hashes": [
+        "74e67c0171835d4144426625e5ce47c193ddd381"
+      ]
+    },
+    {
+      "code": "M-080",
+      "name": "",
+      "type": "",
+      "material": "",
+      "color": "",
+      "variants": [
+        {
+          "label": "",
+          "dims": ""
+        }
+      ],
+      "images": [
+        "products/M-080.webp"
+      ],
+      "needsCompletion": true,
+      "source": "WhatsApp Unknown 2026-12-07 at 18.47.00.zip/WhatsApp Image 2026-12-07 at 11.39.36.jpeg",
+      "hashes": [
+        "0e7c3841489196372399a5be31aad75300d9c900"
+      ]
+    }
+  ]
+}

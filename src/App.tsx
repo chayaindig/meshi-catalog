@@ -1,7 +1,6 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useCart, useLocation, SITE } from './data/store'
-import { Link, Anchor, Logo, Toast, Icon, Arrow, wa } from './ui'
-import { LightGrid, LightCell, IconRow } from './components/LightGrid'
+import { Link, Anchor, Logo, Toast, Icon, wa } from './ui'
 import { watchOrphans } from './lib/noOrphans'
 import RunnerBand from './components/RunnerBand'
 import Home from './Home'
@@ -45,39 +44,55 @@ function Header({ onCart }: { onCart: () => void }) {
   )
 }
 
+// ANIMTD: reveal-footer. הפוטר יושב מאחורי הדף, והדף נגלל ומתרומם ממנו וחושף אותו.
 function Footer() {
   const year = new Date().getFullYear()
+  const ref = useRef<HTMLElement>(null)
+  useEffect(() => {
+    const f = ref.current
+    if (!f) return
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { f.style.setProperty('--p', '1'); return }
+    let raf = 0
+    const tick = () => {
+      raf = 0
+      const end = document.querySelector('.page-end')
+      if (!end) return
+      const b = end.getBoundingClientRect().bottom
+      const p = Math.min(Math.max((innerHeight - b) / Math.max(f.offsetHeight, 1), 0), 1)
+      f.style.setProperty('--p', p.toFixed(4))
+    }
+    const on = () => { if (!raf) raf = requestAnimationFrame(tick) }
+    tick()
+    addEventListener('scroll', on, { passive: true }); addEventListener('resize', on)
+    return () => { removeEventListener('scroll', on); removeEventListener('resize', on); cancelAnimationFrame(raf) }
+  }, [])
+  const menu = [
+    <Link to="/catalog">קטלוג השכרה</Link>,
+    <Anchor id="about">עלינו</Anchor>,
+    <Anchor id="contact">יצירת קשר</Anchor>,
+    <button type="button" onClick={() => window.dispatchEvent(new Event('open-request'))}>הבקשה שלי</button>,
+  ]
+  const toTop = () => scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
   return (
-    <footer className="border-t ln tex-paper">
-      {/* הראנר נגלל לרוחב כל הדף כשמגיעים לפוטר */}
-      <div className="pt-6 md:pt-8 overflow-x-clip"><RunnerBand className="h-7 md:h-9" end="start 70%" /></div>
-      <LightGrid className="grid sm:grid-cols-2 lg:grid-cols-4">
-        <LightCell i={0} className="p-6 md:p-10 flex flex-col gap-3 border-b sm:border-l lg:border-b-0 ln">
-          <Logo big />
-        </LightCell>
-        <LightCell i={1} className="p-6 md:p-10 flex flex-col gap-0.5 md:gap-2.5 border-b lg:border-b-0 lg:border-l ln">
-          <p className="font-display font-bold mb-1">ניווט</p>
-          {[
-            <Link to="/catalog" className="group/n flex items-center gap-2 w-fit hover:text-olive">קטלוג השכרה<Arrow className="w-3.5 h-3.5 opacity-0 group-hover/n:opacity-100 transition-opacity" /></Link>,
-            <Anchor id="about" className="group/n flex items-center gap-2 w-fit hover:text-olive">עלינו<Arrow className="w-3.5 h-3.5 opacity-0 group-hover/n:opacity-100 transition-opacity" /></Anchor>,
-            <Anchor id="contact" className="group/n flex items-center gap-2 w-fit hover:text-olive">יצירת קשר<Arrow className="w-3.5 h-3.5 opacity-0 group-hover/n:opacity-100 transition-opacity" /></Anchor>,
-            <button onClick={() => window.dispatchEvent(new Event('open-request'))} className="group/n flex items-center gap-2 w-fit text-start hover:text-olive"><Icon name="bag" className="w-4 h-4" />הבקשה שלי<Arrow className="w-3.5 h-3.5 opacity-0 group-hover/n:opacity-100 transition-opacity" /></button>,
-          ].map((el, k) => <span key={k} className="navlink w-fit [&>*]:py-2 md:[&>*]:py-0">{el}</span>)}
-        </LightCell>
-        <LightCell i={2} className="p-6 md:p-10 flex flex-col gap-3 border-b sm:border-b-0 sm:border-l ln">
-          <p className="font-display font-bold mb-1">יצירת קשר</p>
-          <IconRow icon="phone" href={`tel:${SITE.phone}`}><bdi dir="ltr">{SITE.phone}</bdi></IconRow>
-          <IconRow icon="mail" href={`mailto:${SITE.email}`}>{SITE.email}</IconRow>
-          <IconRow icon="whatsapp" href={wa()} external>וואטסאפ</IconRow>
-          <IconRow icon="instagram" href={`https://instagram.com/${SITE.instagram}`} external>אינסטגרם</IconRow>
-        </LightCell>
-        <LightCell i={3} className="p-6 md:p-10 flex flex-col gap-3">
-          <p className="font-display font-bold mb-1">ימים ושעות</p>
-          <IconRow icon="clock"><span className="block max-w-60 text-pretty">{SITE.hours}</span></IconRow>
-          <IconRow icon="pickup"><span className="block max-w-60 text-pretty">{SITE.pickup}</span></IconRow>
-        </LightCell>
-      </LightGrid>
-      <p className="border-t ln px-6 md:px-10 py-4 text-note text-muted">© משי עיצובים {year}</p>
+    <footer ref={ref} className="rf" dir="rtl">
+      <div className="rf-say">
+        <p className="rf-close">עיצוב והפקת אירועים<br />והשכרת ציוד</p>
+        <p className="rf-tag">{SITE.area}</p>
+      </div>
+      <nav className="rf-menu" aria-label="תפריט תחתון">
+        {menu.map((el, i) => <span key={i} className="rf-link" style={{ ['--i' as string]: i }}>{el}</span>)}
+      </nav>
+      <div className="rf-contact">
+        <a href={`tel:${SITE.phone}`}><Icon name="phone" className="w-[18px] h-[18px]" /><bdi dir="ltr">{SITE.phone}</bdi></a>
+        <a href={`mailto:${SITE.email}`}><Icon name="mail" className="w-[18px] h-[18px]" /><bdi dir="ltr">{SITE.email}</bdi></a>
+        <a href={wa()} target="_blank" rel="noreferrer"><Icon name="whatsapp" className="w-[18px] h-[18px]" />וואטסאפ</a>
+        <a href={`https://instagram.com/${SITE.instagram}`} target="_blank" rel="noreferrer"><Icon name="instagram" className="w-[18px] h-[18px]" />אינסטגרם</a>
+        <p className="rf-hours"><Icon name="clock" className="w-[18px] h-[18px]" />{SITE.hours}</p>
+      </div>
+      <span className="rf-line" aria-hidden="true" />
+      <div className="rf-name" aria-hidden="true"><span>משי עיצובים</span></div>
+      <p className="rf-legal">© משי עיצובים <bdi dir="ltr">{year}</bdi></p>
+      <button type="button" className="rf-top" onClick={toTop}><span className="rf-arr" aria-hidden="true">↑</span>למעלה</button>
     </footer>
   )
 }
@@ -105,7 +120,11 @@ export default function App() {
     <>
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:right-2 focus:z-50 focus:bg-ink focus:text-cream focus:px-4 focus:py-2">דילוג לתוכן הראשי</a>
       <Header onCart={() => setCartOpen(true)} />
-      <main id="main">{loc.startsWith('/catalog') ? <Catalog /> : <Home />}</main>
+      <div className="page-end">
+        <main id="main">{loc.startsWith('/catalog') ? <Catalog /> : <Home />}</main>
+        {/* הראנר נגלל לרוחב הדף לפני שהפוטר נחשף */}
+        <div className="pt-6 md:pt-8 pb-6 md:pb-8 overflow-x-clip"><RunnerBand className="h-7 md:h-9" end="start 70%" /></div>
+      </div>
       <Footer />
       <FloatWA />
       <Toast />

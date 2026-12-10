@@ -121,6 +121,7 @@ export default function App() {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:right-2 focus:z-50 focus:bg-ink focus:text-cream focus:px-4 focus:py-2">דילוג לתוכן הראשי</a>
       <Header onCart={() => setCartOpen(true)} />
       <div className="page-end">
+        <div className="table-runner" aria-hidden="true"><i /></div>
         <main id="main">{loc.startsWith('/catalog') ? <Catalog /> : <Home />}</main>
         {/* הראנר נגלל לרוחב הדף לפני שהפוטר נחשף */}
         <div className="pt-6 md:pt-8 pb-6 md:pb-8 overflow-x-clip"><RunnerBand className="h-7 md:h-9" end="start 70%" /></div>

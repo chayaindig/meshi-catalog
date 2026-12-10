@@ -24,9 +24,9 @@ export default function Hero() {
   const up = (d: number) => still ? {} : { initial: { opacity: 0, y: 22 }, animate: { opacity: 1, y: 0 }, transition: { duration: .9, delay: d, ease } }
 
   return (
-    <section className="relative grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] lg:h-[calc(100svh-4rem)] lg:min-h-[38rem] lg:max-h-[60rem] border-b ln overflow-clip">
+    <section className="relative grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] lg:h-[calc(100svh-4rem)] lg:min-h-[38rem] lg:max-h-[60rem] overflow-clip">
       {/* טקסט: הלוגו בגדול, ומתחתיו ה-h1 */}
-      <div className="relative z-10 tex flex flex-col justify-center items-center lg:items-start text-center lg:text-start gap-5 md:gap-6 px-6 md:px-12 xl:px-16 pt-10 pb-9 lg:py-12 lg:border-l ln">
+      <div className="relative z-10 flex flex-col justify-center items-center lg:items-start text-center lg:text-start gap-5 md:gap-6 px-6 md:px-12 xl:px-16 pt-10 pb-9 lg:py-12 lg:border-l ln">
         <motion.img src={BASE + 'logo-mark.svg'} alt="" aria-hidden="true" {...up(.1)}
           className="w-[min(62vw,15rem)] md:w-[17rem] xl:w-[19rem] h-auto select-none" draggable={false} />
         <motion.h1 {...up(.3)} className="font-display font-bold text-[1.15rem] md:text-sub leading-snug flex flex-wrap justify-center lg:justify-start items-center gap-x-3 gap-y-1">

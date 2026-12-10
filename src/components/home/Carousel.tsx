@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react'
 import { motion, useAnimationFrame, useMotionValue, useReducedMotion } from 'motion/react'
 import { CAROUSEL } from '../../data/media'
-import { Link, Title } from '../../ui'
+import { Link, Title, Arrow } from '../../ui'
 
 const TILT = [-3, 2.2, -1.4, 3, -2.4, 1.6, -3.2, 2.6, -1.8, 1.2]
 const SPEED = 0.045 // פיקסלים לאלפית שנייה
@@ -28,10 +28,10 @@ export default function Carousel() {
 
   const list = [...CAROUSEL, ...CAROUSEL]
   return (
-    <section className="relative border-b ln py-14 md:py-24 overflow-clip" aria-label="השראה מהשולחן">
+    <section className="screen relative py-14 md:py-16 overflow-clip" aria-label="השראה מהשולחן">
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 px-4 md:px-10 mb-6 md:mb-10">
         <Title text="השראה|מהשולחן" />
-        <Link to="/catalog" className="link w-fit py-2.5 md:py-0">לכל הקטלוג</Link>
+        <Link to="/catalog" className="btn btn-solid w-fit">לכל הקטלוג <Arrow /></Link>
       </div>
       <div dir="ltr" className="cursor-grab active:cursor-grabbing select-none touch-pan-y"
         onMouseEnter={() => setHold(true)} onMouseLeave={() => setHold(false)}

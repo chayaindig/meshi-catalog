@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { BASE } from '../../lib/base'
 import { SITE } from '../../data/store'
+import { Link, Arrow } from '../../ui'
 
 // ANIMTD: clip-slideshow-thumbs. "אירועים שעיצבנו": האירוע הכחול במערה. תמונה חדשה נפתחת בעיגול מנקודת הממוזערת.
 const r = (n: string) => `${BASE}img/real/real-${n}.webp`
@@ -81,13 +82,16 @@ export default function EventSlideshow() {
 
   const ringPaused = paused || still
   return (
-    <section className="cs" aria-roledescription="קרוסלה" aria-label="אירועים שעיצבנו"
+    <section className="cs screen" aria-roledescription="קרוסלה" aria-label="אירועים שעיצבנו"
       onPointerEnter={() => { hold.current.hover = true; document.querySelector('.cs')?.classList.add('is-hold') }}
       onPointerLeave={() => { hold.current.hover = false; document.querySelector('.cs')?.classList.remove('is-hold') }}
       onFocus={() => { hold.current.focus = true }} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget as Node)) hold.current.focus = false }}>
       <div className="cs-head">
         <h2 className="cs-title">אירועים שעיצבנו</h2>
-        <a href={`https://instagram.com/${SITE.instagram}`} target="_blank" rel="noreferrer" className="link">עוד אירועים באינסטגרם</a>
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+          <Link to="/catalog" className="btn btn-solid">לקטלוג הציוד <Arrow /></Link>
+          <a href={`https://instagram.com/${SITE.instagram}`} target="_blank" rel="noreferrer" className="link">עוד אירועים באינסטגרם</a>
+        </div>
       </div>
       <div className="cs-col">
         <figure ref={fig} className="cs-fig">

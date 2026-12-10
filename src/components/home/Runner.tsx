@@ -149,7 +149,7 @@ export default function Runner() {
 
   if (still) {
     return (
-      <section ref={ref} className="border-b ln py-14 md:py-20 flex flex-col gap-8" aria-label="מה יש במחסן">
+      <section ref={ref} className="screen py-14 md:py-20 flex flex-col gap-8" aria-label="מה יש במחסן">
         {head}
         <div ref={stage} className="overflow-x-auto h-[28rem] md:h-[34rem] [--pad:24px] md:[--pad:60px]">{track(false)}</div>
       </section>
@@ -157,7 +157,7 @@ export default function Runner() {
   }
 
   return (
-    <section ref={ref} className="relative h-[280svh] md:h-[300svh] border-b ln" aria-label="מה יש במחסן">
+    <section ref={ref} className="relative h-[280svh] md:h-[300svh]" aria-label="מה יש במחסן">
       <div className="sticky top-16 h-[calc(100svh-4rem)] flex flex-col pt-10 md:pt-14 overflow-clip depth">
         {head}
         <div ref={stage} className="relative flex-1 min-h-0 [--pad:24px] md:[--pad:60px]">

@@ -128,7 +128,7 @@ function Head({ active, onJump }: { active?: number; onJump?: (i: number) => voi
 // גרסה סטטית ל-reduced motion: שלושה בלוקים אחד מתחת לשני
 function StaticServices() {
   return (
-    <section id="services" className="border-b ln px-4 md:px-10 py-14 md:py-20 flex flex-col gap-12">
+    <section id="services" className="px-4 md:px-10 py-14 md:py-20 flex flex-col gap-12">
       <Head />
       {STEPS.map((s) => (
         <div key={s.word} className="@container grid lg:grid-cols-[1fr_1.15fr] gap-6 lg:gap-12 items-center">
@@ -161,10 +161,10 @@ export default function Services() {
   const s = STEPS[active]
 
   return (
-    <section ref={ref} id="services" className="relative h-[260svh] lg:h-[330svh] border-b ln">
+    <section ref={ref} id="services" className="relative h-[260svh] lg:h-[330svh]">
       <div className="sticky top-16 h-[calc(100svh-4rem)] grid grid-rows-[minmax(0,1fr)_auto] lg:grid-rows-1 lg:grid-cols-[1fr_1.2fr] overflow-clip">
         {/* טקסט: מימין בדסקטופ, מתחת לתמונה במובייל */}
-        <div className="@container order-2 lg:order-1 relative z-10 tex px-4 md:px-10 pt-4 pb-[5.25rem] md:pb-8 lg:py-12 flex flex-col gap-4 lg:gap-6 lg:justify-between lg:border-l ln">
+        <div className="@container order-2 lg:order-1 relative z-10 px-4 md:px-10 pt-4 pb-[5.25rem] md:pb-8 lg:py-12 flex flex-col gap-4 lg:gap-6 lg:justify-between lg:border-l ln">
           <Head active={active} onJump={jump} />
           <div className="relative min-h-[15.5rem] md:min-h-[17rem] lg:min-h-[24rem] flex flex-col justify-end">
             <AnimatePresence mode="wait" initial={false}>

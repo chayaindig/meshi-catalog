@@ -16,6 +16,14 @@ function Header({ onCart }: { onCart: () => void }) {
   const n = lines.reduce((s, l) => s + l.qty, 0)
   const [menu, setMenu] = useState(false)
   useEffect(() => setMenu(false), [loc])
+  // בדף הבית, מעל סצנות ההליכה, הכותרת שקופה ולבנה
+  const [over, setOver] = useState(false)
+  useEffect(() => {
+    if (loc !== '/') { setOver(false); return }
+    const f = () => { const e = document.querySelector<HTMLElement>('.finale'); setOver(!!e && scrollY < e.offsetTop - 64) }
+    f(); addEventListener('scroll', f, { passive: true }); addEventListener('resize', f)
+    return () => { removeEventListener('scroll', f); removeEventListener('resize', f) }
+  }, [loc])
   const nav = [
     <Link key="h" to="/" className="navlink" aria-current={loc === '/' ? 'page' : undefined}>בית</Link>,
     <Link key="c" to="/catalog" className="navlink" aria-current={loc.startsWith('/catalog') ? 'page' : undefined}>קטלוג השכרה</Link>,
@@ -23,7 +31,7 @@ function Header({ onCart }: { onCart: () => void }) {
     <Anchor key="k" id="contact" className="navlink">יצירת קשר</Anchor>,
   ]
   return (
-    <header className="sticky top-0 z-30 tex border-b ln">
+    <header className={`${loc === '/' ? 'fixed inset-x-0' : 'sticky'} top-0 z-30 transition-colors duration-300 ${over ? 'hdr-over' : 'tex border-b ln'}`}>
       <div className="flex items-center justify-between gap-4 h-16 px-4 md:px-10">
         <Link to="/" className="shrink-0"><Logo /></Link>
         <nav aria-label="ראשי" className="hidden md:flex gap-9 text-[0.95rem] [&_a]:py-1 [&_a:hover]:text-olive">{nav}</nav>
@@ -121,7 +129,6 @@ export default function App() {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:right-2 focus:z-50 focus:bg-ink focus:text-cream focus:px-4 focus:py-2">דילוג לתוכן הראשי</a>
       <Header onCart={() => setCartOpen(true)} />
       <div className="page-end">
-        <div className="table-runner" aria-hidden="true"><i /></div>
         <main id="main">{loc.startsWith('/catalog') ? <Catalog /> : <Home />}</main>
         {/* הראנר נגלל לרוחב הדף לפני שהפוטר נחשף */}
         <div className="pt-6 md:pt-8 pb-6 md:pb-8 overflow-x-clip"><RunnerBand className="h-7 md:h-9" end="start 70%" /></div>

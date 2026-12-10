@@ -415,15 +415,37 @@
 }
 @media (prefers-reduced-motion: reduce) { .works-track { animation: none; } }
 
-/* תיק העבודות: Dolly Gallery על רקע קבוע */
-.wg { position: relative; }
-.wg-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; background: var(--wine); color: #fff; }
-.wg-shade { background: radial-gradient(60% 60% at 50% 50%, rgba(20,10,12,.5), rgba(20,10,12,.82)); }
-.wg-stage > .walk-media { filter: blur(6px) saturate(.9); transform: scale(1.06); }
-.wg .dolly-gallery { position: absolute; inset: 0; }
-.wg-head { position: absolute; top: clamp(76px, 10svh, 110px); inset-inline: 0; display: flex; justify-content: center; pointer-events: none; text-align: center; }
-.wg-head .walk-h { align-items: center; }
-.wg-head .walk-thin { font-size: clamp(1.6rem, 4vw, 3.4rem); }
-.wg-head .walk-heavy { font-size: clamp(2rem, 4.6vw, 4rem); }
-.wg-cap { position: absolute; bottom: clamp(20px, 5svh, 44px); inset-inline: 0; margin: 0; display: flex; justify-content: center; align-items: baseline; gap: 12px; padding-inline: 20px; text-align: center; font-size: clamp(1rem, 1.3vw, 1.2rem); text-shadow: 0 2px 14px rgba(0,0,0,.6); pointer-events: none; }
-.wg-n { font-size: var(--text-note); color: var(--blush); letter-spacing: .06em; white-space: nowrap; }
+/* תיק העבודות: מדף תמונות פתוח על רקע קבוע */
+.rk { position: relative; height: 100svh; min-height: 620px; overflow: clip; background: var(--wine); color: #fff; box-sizing: border-box;
+  padding: clamp(92px, 12svh, 120px) clamp(20px, 5vw, 64px) clamp(28px, 5svh, 48px);
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto minmax(0, 1fr) auto; column-gap: 24px;
+  grid-template-areas: "title ctrl" "rack rack" "cap cap"; }
+.rk > .rk-bg { filter: blur(6px) saturate(.9); transform: scale(1.06); }
+.rk-shade { background: radial-gradient(60% 60% at 50% 50%, rgba(20,10,12,.5), rgba(20,10,12,.82)); }
+.rk-h { grid-area: title; position: relative; align-self: start; align-items: flex-start; }
+.rk-h .walk-thin { font-size: clamp(1.6rem, 3.4vw, 3rem); }
+.rk-h .walk-heavy { font-size: clamp(2rem, 4.2vw, 3.8rem); }
+.rk-ctrl { grid-area: ctrl; position: relative; display: flex; gap: 10px; align-self: end; }
+.rk-rack { grid-area: rack; position: relative; margin-inline: calc(-1 * clamp(20px, 5vw, 64px)); perspective: calc(var(--w) * 3); perspective-origin: 50% 50%;
+  touch-action: pan-y; cursor: grab; outline: none; user-select: none; -webkit-user-select: none; }
+.rk-rack:active { cursor: grabbing; }
+.rk-rack:focus-visible { box-shadow: inset 0 0 0 2px var(--blush); border-radius: 14px; }
+.rk-card { --s: calc(var(--w) / 1483); position: absolute; left: 50%; top: 50%; width: var(--w); height: var(--w); margin-top: calc(var(--w) / -2);
+  border-radius: 14px; overflow: hidden; background: #2a1519; transform-style: preserve-3d; will-change: transform, opacity; backface-visibility: hidden;
+  box-shadow: 0 calc(653 * var(--s)) calc(250 * var(--s)) 0 rgba(0,0,0,.01), 0 calc(367 * var(--s)) calc(220 * var(--s)) 0 rgba(0,0,0,.05), 0 calc(163 * var(--s)) calc(163 * var(--s)) 0 rgba(0,0,0,.09), 0 calc(41 * var(--s)) calc(90 * var(--s)) 0 rgba(0,0,0,.1); }
+.rk-card img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+.rk-hit { position: absolute; inset: 0; background: transparent; border: 0; padding: 0; cursor: pointer; }
+.rk-hit[aria-current] { cursor: zoom-in; }
+.rk-hit:focus-visible { outline: 2px solid var(--blush); outline-offset: -6px; border-radius: 14px; }
+.rk-cap { grid-area: cap; position: relative; justify-self: center; text-align: center; padding-top: 8px; }
+.rk-name { margin: 0; display: inline-flex; align-items: center; gap: 10px; font-size: clamp(1.25rem, 2vw, 1.75rem); font-weight: 500; line-height: 1.2; animation: rk-in .25s ease-out; }
+.rk-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--blush); }
+.rk-n { margin: 6px 0 0; font-size: var(--text-note); color: rgba(255,255,255,.72); letter-spacing: .06em; }
+@keyframes rk-in { from { opacity: 0 } }
+@media (max-width: 767px) {
+  .rk { height: auto; min-height: 100svh; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto auto auto; row-gap: 20px; grid-template-areas: "title" "rack" "cap" "ctrl"; }
+  .rk-rack { height: 300px; }
+  .rk-ctrl { justify-self: stretch; }
+  .rk-ctrl .walk-btn { flex: 1; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { .rk-name { animation: none; } }

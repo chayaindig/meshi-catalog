@@ -4,7 +4,7 @@ import { IconRow } from './components/LightGrid'
 import ContactSwitch from './components/home/ContactSwitch'
 import About from './components/home/About'
 import Gate from './components/walk/Gate'
-import WalkGallery from './components/walk/WalkGallery'
+import RackGallery from './components/walk/RackGallery'
 import Stack from './components/walk/Stack'
 import { Scene, Beat } from './components/walk/Scene'
 import { BASE } from './lib/base'
@@ -94,7 +94,7 @@ export default function Home() {
         )}
       </Scene>
 
-      <WalkGallery poster={P(3)} />
+      <RackGallery poster={P(3)} />
 
       <section className="finale" aria-labelledby="finale-h">
         <div className="finale-head">
